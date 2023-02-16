@@ -1,6 +1,3 @@
-
-8,56
-
 function ComprasNaBolsa(codigo, valorDaAcao, quantidade){
   const valorDaCompra = valorDaAcao * quantidade
   return {valorDaCompra, codigo, quantidade, valorDaAcao}
