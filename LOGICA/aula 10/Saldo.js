@@ -14,7 +14,7 @@ const clientes = [
   'Annie',
   'Walter Kovacs',
   'Charmosa',
-  'José',
+  'Jose',
   'Neymar'
 ]
 
@@ -38,6 +38,7 @@ const saldos = [
 ]
 const nomeCliente = prompt("nome: ")
 
+
 function acharCliente(nome){
   let achouCliente = false
 
@@ -49,12 +50,11 @@ function acharCliente(nome){
       let indexCliente = clientesUpper.indexOf(cliente)
       let saldo = saldos[indexCliente]
       
-      console.log(`\nCliente: ${cliente} \nSaldo nas conta corrente: ${saldo}\n`)
+      console.log(`\nCliente: ${cliente} \nSaldo na conta corrente: ${saldo}\n`)
       achouCliente = true
       break
     } 
   }
-
   if(!achouCliente) console.log('cliente não encontrado 🙄')
 }
 

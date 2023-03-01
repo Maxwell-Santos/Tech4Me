@@ -7,15 +7,17 @@ let acompanhamento = ''
 
 const concluir = "concluir"
 
-console.log("você tem direito até cinco acompanhamentos")
+console.log("você tem direito até 5 acompanhamentos")
 
 do {
   acompanhamento = prompt('acompanhamento: ')
   todosOsAcompanhamentos.push(acompanhamento)
   total += 2
 
-} while(acompanhamento != concluir || todosOsAcompanhamentos.length == 5)
+  if(todosOsAcompanhamentos.length == 5) break
 
-console.log('Total dos acompanhamentos: ', total)
+} while(acompanhamento != concluir)
 
-console.log(todosOsAcompanhamentos)
+console.log('Preço com os acompanhamentos: R$', total)
+
+console.log('Lanche:', lanche, '\nAcompanhamentos:', todosOsAcompanhamentos)
