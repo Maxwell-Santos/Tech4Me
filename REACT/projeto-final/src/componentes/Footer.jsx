@@ -1,7 +1,7 @@
 export default function Footer() {
   return (
     <footer className="text-center text-sm">
-      &copy; <a href="http://maxwellads.vercel.app" target="_blank">Maxwell Alves dos Santos 2023</a>
+      &copy; <a href="https://www.linkedin.com/in/maxwell-santos-2ab722210/" target="_blank">Maxwell Alves dos Santos 2023</a>
     </footer>
   )
 }

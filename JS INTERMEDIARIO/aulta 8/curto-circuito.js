@@ -37,7 +37,7 @@ let e_o_max = pessoa.nome == "max" && pessoa.idade == 19
 // o objeto desse sistema, é mostrar o botão de login, apenas se o usuário preencher todos os inputs
 
 var input_name = "max"
-var input_email = "max@gmail.com"
+var input_email = "usuario@example.com"
 var input_senha = "123"
 
 /**

@@ -1,6 +1,6 @@
 
 var input_name = "max"
-var input_email = "max@gmail.com"
+var input_email = "usuario@example.com"
 var input_senha = "123"
 
 /**
