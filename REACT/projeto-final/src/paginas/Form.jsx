@@ -84,7 +84,7 @@ export default function Form() {
             type="email"
             name="email"
             id="email"
-            placeholder="exemplo@gmail.com"
+            placeholder="usuario@example.com"
             value={email}
             onChange={event => setEmail(event.target.value)}
             required
